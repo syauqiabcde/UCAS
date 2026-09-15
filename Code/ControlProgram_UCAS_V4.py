@@ -594,7 +594,7 @@ class ManualModeFrame(ttk.Frame):
         # ---- Stored sequence ----
         ttk.Label(self, text="Stored sequence:", style="Big.TLabel").grid(
             row=row, column=0, sticky="nw", **pad)
-        self.sequence_box = tk.Text(self, height=10, width=60, font=("Consolas", 13))
+        self.sequence_box = tk.Text(self, height=5, width=60, font=("Consolas", 13))
         self.sequence_box.grid(row=row, column=1, columnspan=4, **pad)
         self.sequence_box.tag_configure("running", background="yellow")
         row += 1

@@ -1,0 +1,54 @@
+{
+  "coordinates": {
+    "yellow": {
+      "X": 11,
+      "Y": 0,
+      "Z_bottom": -12000
+    },
+    "orange": {
+      "X": 7,
+      "Y": 0,
+      "Z_bottom": -12000
+    },
+    "pink": {
+      "X": 5,
+      "Y": 0,
+      "Z_bottom": -12000
+    },
+    "red": {
+      "X": 8,
+      "Y": 0,
+      "Z_bottom": -12000
+    },
+    "green": {
+      "X": 9,
+      "Y": 0,
+      "Z_bottom": -12000
+    },
+    "blue": {
+      "X": 6,
+      "Y": 0,
+      "Z_bottom": -12000
+    },
+    "violet": {
+      "X": 10,
+      "Y": 0,
+      "Z_bottom": -12000
+    },
+    "black": {
+      "X": 4,
+      "Y": 0,
+      "Z_bottom": -12000
+    },
+    "target": {
+      "X": 3,
+      "Y": 0,
+      "Z_bottom": -12000
+    }
+  },
+  "steps_per_coord_X": 520,
+  "steps_per_coord_Y": 1000,
+  "z_travel": 8000,
+  "pipette_rest": -7000,
+  "pipette_full": 23000
+}
