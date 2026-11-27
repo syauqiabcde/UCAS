@@ -1,111 +1,108 @@
 {
   "coordinates": {
     "yellow": {
-<<<<<<< HEAD
-      "X": 11,
-      "Y": 0,
-      "Z_bottom": -12000
+      "X": 0,
+      "Y": 0
     },
     "orange": {
-      "X": 7,
-      "Y": 0,
-      "Z_bottom": -12000
+      "X": 0,
+      "Y": 0
     },
     "pink": {
-      "X": 5,
-      "Y": 0,
-      "Z_bottom": -12000
+      "X": 0,
+      "Y": 0
     },
     "red": {
-      "X": 8,
-      "Y": 0,
-      "Z_bottom": -12000
+      "X": 0,
+      "Y": 0
     },
     "green": {
-      "X": 9,
-      "Y": 0,
-      "Z_bottom": -12000
+      "X": 0,
+      "Y": 0
     },
     "blue": {
+      "X": 0,
+      "Y": 0
+    },
+    "violet": {
+      "X": 0,
+      "Y": 0
+    },
+    "black": {
+      "X": 0,
+      "Y": 0
+    },
+    "target": {
       "X": 6,
-      "Y": 0,
-      "Z_bottom": -12000
+      "Y": -42
     },
-    "violet": {
-      "X": 10,
-      "Y": 0,
-      "Z_bottom": -12000
+    "solvent_1": {
+      "X": 6,
+      "Y": -15
     },
-    "black": {
-      "X": 4,
-      "Y": 0,
-      "Z_bottom": -12000
+    "solvent_2": {
+      "X": 6,
+      "Y": 8
     },
-    "target": {
-      "X": 3,
-      "Y": 0,
-      "Z_bottom": -12000
-    }
-  },
-  "steps_per_coord_X": 520,
-  "steps_per_coord_Y": 1000,
-  "z_travel": 8000,
-  "pipette_rest": -7000,
-  "pipette_full": 23000
-=======
+    "solvent_3": {
       "X": 0,
       "Y": 0
     },
-    "orange": {
+    "solvent_4": {
       "X": 0,
       "Y": 0
     },
-    "pink": {
+    "solvent_5": {
       "X": 0,
       "Y": 0
     },
-    "red": {
+    "solvent_6": {
       "X": 0,
       "Y": 0
     },
-    "green": {
+    "solvent_7": {
       "X": 0,
       "Y": 0
     },
-    "blue": {
-      "X": 0,
-      "Y": 0
-    },
-    "violet": {
-      "X": 0,
-      "Y": 0
-    },
-    "black": {
-      "X": 0,
-      "Y": 0
-    },
-    "target": {
+    "solvent_8": {
       "X": 0,
       "Y": 0
     }
   },
   "steps_per_coord_X": 1000,
   "steps_per_coord_Y": 1000,
-  "z_up": 0,
-  "z_down": 0,
-  "pipette_up": 0,
-  "pipette_down": 0,
-  "speed_X": 4000,
+  "z_up": 6000,
+  "z_down": -29000,
+  "pipette_up": -2000,
+  "pipette_down": 25000,
+  "speed_X": 2000,
   "speed_Y": 4000,
   "speed_Z": 2000,
   "speed_P": 4000,
-  "accel_X": 2000,
+  "accel_X": 1000,
   "accel_Y": 2000,
   "accel_Z": 1000,
   "accel_P": 2000,
   "camera_overhead_index": 0,
-  "camera_head_index": -1,
+  "camera_head_index": 1,
   "calibration": null,
-  "boundary": null
->>>>>>> 01f2aaa93fe65d233ddf4df20f2b4007d0a7a16b
+  "boundary": null,
+  "autocal_probe_steps": 500,
+  "autocal_convergence_px": 5,
+  "autocal_initial_steps_per_pixel": 700,
+  "autocal_max_iterations": 8,
+  "autocal_max_step_per_jog": 5000,
+  "n_solvents": 2,
+  "solvent_names": [
+    "MEA",
+    "Water",
+    "Solvent 3",
+    "Solvent 4",
+    "Solvent 5",
+    "Solvent 6",
+    "Solvent 7",
+    "Solvent 8"
+  ],
+  "solvent_target_volume_ml": 10.0,
+  "solvent_volume_per_cycle_ml": 0.1
 }
